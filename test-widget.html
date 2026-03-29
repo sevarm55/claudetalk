@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тестовый сайт — Салон красоты "Элит"</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, sans-serif; background: #f5f5f5; color: #333; }
+    header { background: #2d2d2d; color: white; padding: 20px 40px; }
+    header h1 { font-size: 24px; }
+    header p { opacity: 0.7; margin-top: 4px; }
+    main { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+    .card { background: white; border-radius: 12px; padding: 30px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+    .card h2 { margin-bottom: 10px; }
+    .card p { color: #666; line-height: 1.6; }
+    .services { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; }
+    .service { background: #f9f9f9; padding: 15px; border-radius: 8px; }
+    .service h3 { font-size: 14px; margin-bottom: 5px; }
+    .service .price { color: #7c3aed; font-weight: bold; }
+    footer { text-align: center; padding: 30px; color: #999; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>💇‍♀️ Салон красоты "Элит"</h1>
+    <p>Красота — это искусство</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <h2>О нас</h2>
+      <p>Салон красоты "Элит" — это место, где вы можете расслабиться и насладиться качественным обслуживанием. Мы работаем с 2015 года и предлагаем широкий спектр услуг.</p>
+    </div>
+
+    <div class="card">
+      <h2>Наши услуги</h2>
+      <div class="services">
+        <div class="service">
+          <h3>Стрижка женская</h3>
+          <p class="price">от 2000 ₽</p>
+        </div>
+        <div class="service">
+          <h3>Окрашивание</h3>
+          <p class="price">от 4000 ₽</p>
+        </div>
+        <div class="service">
+          <h3>Маникюр</h3>
+          <p class="price">от 1500 ₽</p>
+        </div>
+        <div class="service">
+          <h3>Укладка</h3>
+          <p class="price">от 1000 ₽</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Контакты</h2>
+      <p>📍 ул. Пушкина, д. 10<br>📞 +7 (999) 123-45-67<br>🕐 Пн-Сб: 10:00 - 20:00</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2024 Салон красоты "Элит". Все права защищены.</p>
+  </footer>
+
+  <!-- 👇 Виджет ClaudeTalk — ЗАМЕНИ KEY на свой! -->
+  <script src="http://localhost:3000/widget.js" data-key="REPLACE_WITH_YOUR_KEY"></script>
+</body>
+</html>
